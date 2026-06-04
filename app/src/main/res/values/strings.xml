@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Qall</string>
+    <string name="default_web_client_id">AIzaSyD4Wn0Tb7Ve3NB-UavG7j9IRqoBajJEWuI</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+</resources>

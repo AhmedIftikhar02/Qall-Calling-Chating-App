@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_call"
+        android:title="Call"
+        android:icon="@drawable/call_icon"
+        app:showAsAction="ifRoom"
+        />
+
+    <item
+        android:id="@+id/action_video_call"
+        android:title="Video Call"
+        android:icon="@drawable/video"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_clear_chat"
+        android:title="Clear Chat"
+        android:icon="@drawable/delete"
+        app:showAsAction="ifRoom" />
+</menu>

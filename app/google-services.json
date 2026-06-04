@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1014481251963",
+    "project_id": "screencraze-52f89",
+    "storage_bucket": "screencraze-52f89.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014481251963:android:108fcf773f6aeda5de3cde",
+        "android_client_info": {
+          "package_name": "com.example.qall"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1014481251963-joe61hpne115boq7mp1ks2ff5858ails.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.qall",
+            "certificate_hash": "3bcc00cf1174617b0697baba054cfce46d9da282"
+          }
+        },
+        {
+          "client_id": "1014481251963-eklouu8sqf7kbs59goftkb81ck4pue6e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4Wn0Tb7Ve3NB-UavG7j9IRqoBajJEWuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1014481251963-eklouu8sqf7kbs59goftkb81ck4pue6e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

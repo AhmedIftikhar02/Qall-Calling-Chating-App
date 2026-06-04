@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="primary_dark">#25D366</color> <!-- WhatsApp green -->
+    <color name="primary_variant_dark">#25D366</color>
+    <color name="accent_dark">#25D366</color> <!-- Lighter green -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B3B3B3</color>
+    <color name="divider_dark">#373737</color>
+    <!-- Background and Surface -->
+    <color name="text_hint_dark">#667781</color> <!-- Hint/disabled text -->
+    <color name="text_accent_dark">#25D366</color> <!-- WhatsApp green accent -->
+    <color name="send_message_bg">#0B7633</color> <!-- WhatsApp green accent -->
+    <color name="blue_tick">#34B7F1</color> <!-- WhatsApp green accent -->
+</resources>
